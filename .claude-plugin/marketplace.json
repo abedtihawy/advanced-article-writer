@@ -1,8 +1,8 @@
 {
   "name": "o-is-writing",
-  "description": "Writing plugins by O-IS for Claude.",
+  "description": "Writing plugins by Abed Tihawy for Claude.",
   "owner": {
-    "name": "O-IS",
+    "name": "Abed Tihawy",
     "url": "https://github.com/abedtihawy"
   },
   "plugins": [
