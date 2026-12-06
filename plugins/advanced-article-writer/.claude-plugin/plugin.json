@@ -1,0 +1,16 @@
+{
+  "name": "advanced-article-writer",
+  "displayName": "Advanced Article Writer",
+  "version": "1.0.0",
+  "description": "Research, write, edit, SEO-optimize and translate publication-ready articles in any language, Arabic and other right-to-left languages included, with linked sources and export to Word, PDF, HTML and WordPress.",
+  "author": {
+    "name": "O-IS",
+    "url": "https://www.linkedin.com/in/abed-tihawy-8280a2a/"
+  },
+  "homepage": "https://github.com/abedtihawy/advanced-article-writer",
+  "repository": "https://github.com/abedtihawy/advanced-article-writer",
+  "license": "MIT",
+  "keywords": ["writing", "articles", "content", "seo", "arabic", "rtl", "translation", "blogging", "research"],
+  "documentationUrl": "https://github.com/abedtihawy/advanced-article-writer#readme",
+  "supportUrl": "https://github.com/abedtihawy/advanced-article-writer/issues"
+}

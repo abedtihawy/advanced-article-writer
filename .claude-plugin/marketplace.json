@@ -1,0 +1,15 @@
+{
+  "name": "o-is",
+  "description": "Writing plugins by O-IS for Claude.",
+  "owner": {
+    "name": "O-IS",
+    "url": "https://github.com/abedtihawy"
+  },
+  "plugins": [
+    {
+      "name": "advanced-article-writer",
+      "source": "./plugins/advanced-article-writer",
+      "description": "Research, write, SEO-optimize and translate publication-ready articles in any language, Arabic/RTL included."
+    }
+  ]
+}

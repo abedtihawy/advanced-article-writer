@@ -25,13 +25,23 @@
 
 المهارات متاحة في كل خطط Claude بما فيها المجانية، وقد يحتاج مالك الحساب في خطط Team وEnterprise إلى السماح بها أولًا. راجع [دليل Anthropic](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
 
-**Claude Code**
+**Claude Code (كإضافة، الطريقة الموصى بها)**
+
+</div>
+
+```
+/plugin install advanced-article-writer --marketplace abedtihawy/advanced-article-writer
+```
+
+<div dir="rtl">
+
+**Claude Code (كمهارة منفردة)**
 
 </div>
 
 ```bash
 git clone https://github.com/abedtihawy/advanced-article-writer.git
-cp -r advanced-article-writer/advanced-article-writer ~/.claude/skills/
+cp -r advanced-article-writer/plugins/advanced-article-writer/skills/advanced-article-writer ~/.claude/skills/
 ```
 
 <div dir="rtl">

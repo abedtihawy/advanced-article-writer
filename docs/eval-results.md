@@ -2,7 +2,7 @@
 
 **Date:** 2026-12-05 · **Scenarios:** 9 · **Runs:** 1 per scenario per configuration
 
-Each scenario was run twice on the same model: once with the skill installed and once without it. A grader checked each answer against 3 to 5 written expectations (see `advanced-article-writer/evals/`).
+Each scenario was run twice on the same model: once with the skill installed and once without it. A grader checked each answer against 3 to 5 written expectations (see `plugins/advanced-article-writer/evals/`).
 
 | | With skill | Without skill |
 |---|---|---|
@@ -31,4 +31,4 @@ Each scenario was run twice on the same model: once with the skill installed and
 - In 6 of 9 scenarios a strong model without the skill also passed. The skill costs about 25 seconds and ~15k tokens more per answer.
 - This is a **single run per scenario**, so the numbers show direction, not statistical certainty. A tenth scenario (`delivery-formats-and-evidence`) was added after this run and has not been scored yet.
 
-The scenarios live in `advanced-article-writer/evals/` (one `prompt.md` and a `graders/` folder each), so you can rerun them or add your own.
+The scenarios live in `plugins/advanced-article-writer/evals/` (one `prompt.md` and a `graders/` folder each), so you can rerun them or add your own.

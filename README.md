@@ -23,13 +23,18 @@ A free, open-source [Claude skill](https://support.claude.com/en/articles/125121
 
 Skills work on all Claude plans, including Free. On Team and Enterprise an owner may need to allow them first. See [Anthropic's guide](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
 
-**Claude Code**
+**Claude Code (as a plugin, recommended)**
+```
+/plugin install advanced-article-writer --marketplace abedtihawy/advanced-article-writer
+```
+
+**Claude Code (as a plain skill)**
 ```bash
 git clone https://github.com/abedtihawy/advanced-article-writer.git
 # personal (all projects)
-cp -r advanced-article-writer/advanced-article-writer ~/.claude/skills/
+cp -r advanced-article-writer/plugins/advanced-article-writer/skills/advanced-article-writer ~/.claude/skills/
 # or for one project only
-cp -r advanced-article-writer/advanced-article-writer <your-project>/.claude/skills/
+cp -r advanced-article-writer/plugins/advanced-article-writer/skills/advanced-article-writer <your-project>/.claude/skills/
 ```
 
 **Optional, for file export:** install [pandoc](https://pandoc.org/installing.html). PDF export also needs [LibreOffice](https://www.libreoffice.org/).
@@ -60,19 +65,22 @@ The biggest gains were asking questions before writing on a thin request, linkin
 ## Repository layout
 
 ```
-advanced-article-writer/        the skill itself (copy this folder to install)
-  SKILL.md                      core principles, modes, workflow
-  references/                   detailed rules, loaded only when needed
-  scripts/export_article.py     export to Word, PDF, HTML, WordPress and more
-  evals/                        10 test scenarios with graders
-dist/advanced-article-writer.zip     packaged skill for upload
-examples/                       sample articles made with the skill
-docs/eval-results.md            test results
+.claude-plugin/marketplace.json           lets Claude Code install the plugin from this repo
+plugins/advanced-article-writer/          the plugin (what the Claude directory lists)
+  .claude-plugin/plugin.json              plugin manifest and icon
+  skills/advanced-article-writer/         the skill (copy this folder to install it on its own)
+    SKILL.md                              core principles, modes, workflow
+    references/                           detailed rules, loaded only when needed
+    scripts/export_article.py             export to Word, PDF, HTML, WordPress and more
+  evals/                                  10 test scenarios with graders
+dist/advanced-article-writer.zip          packaged skill for upload to claude.ai
+examples/                                 sample articles made with the skill
+docs/eval-results.md                      test results
 ```
 
 ## Contributing
 
-Issues and pull requests are welcome: new platforms, article types, languages, or test scenarios. See `advanced-article-writer/README.md` for where each kind of rule lives. Please keep each rule in one file.
+Issues and pull requests are welcome: new platforms, article types, languages, or test scenarios. See `plugins/advanced-article-writer/skills/advanced-article-writer/README.md` for where each kind of rule lives. Please keep each rule in one file.
 
 ## Need more?
 
