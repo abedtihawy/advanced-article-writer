@@ -10,22 +10,48 @@ How to deliver the finished article as a file: Word, PDF, plain text, Google Doc
 - **File names:** short, descriptive, in Latin letters (`selenium-fertility-ar.docx`), so they survive email and uploads.
 - **Save files** in the user's project or output folder and say where they are. If the environment can't produce a format, deliver the closest one and say so.
 
-## 2. The export script
+## 2. Producing the files with pandoc
 
-`scripts/export_article.py` produces every format below from one Markdown file, with the SEO fields and RTL handled:
+Write the article to a Markdown file with its title as the first `# ` heading. Then produce each format with `pandoc` (PDF also needs LibreOffice's `soffice`). If they are missing, install them if you can, or use the fallbacks in section 3. Replace the values in capitals; for a left-to-right language drop the `dir=rtl` option.
+
+Word, ODF and the Google Docs upload copy: append a short visible SEO section to the end of the article first (heading and labels in the article's language), then:
 
 ```bash
-python scripts/export_article.py article.md --lang ar \
-  --seo-title "..." --meta-description "..." \
-  --formats docx,pdf,txt,odt,html,wordpress,gdoc \
-  --slug my-article --keywords "kw1, kw2" --out-dir out/ --basename my-article-ar
+pandoc article.md -o article.docx -M lang=LANG -M dir=rtl \
+  -M title="ARTICLE TITLE" -M subject="SEO TITLE" \
+  -M description="META DESCRIPTION" -M keywords="KW1, KW2"
+pandoc article.md -o article.odt -M lang=LANG -M dir=rtl \
+  -M title="ARTICLE TITLE" -M subject="SEO TITLE" -M description="META DESCRIPTION"
 ```
 
-It needs `pandoc`; PDF also needs LibreOffice (`soffice`). If they are missing, install them if you can, or use the fallbacks in section 3. Write the article file with its title as the first `# ` heading.
+PDF, converted from the Word file so the layout and direction match:
+
+```bash
+soffice --headless --convert-to pdf --outdir out/ article.docx
+```
+
+HTML page, with the SEO title in `<title>` and the meta description in `<meta name="description">`:
+
+```bash
+pandoc article.md -s -t html5 --wrap=none -o article.html -M lang=LANG -M dir=rtl \
+  -M pagetitle="SEO TITLE" -M description-meta="META DESCRIPTION"
+```
+
+WordPress: convert the body without the `# ` title line to an HTML fragment, and write the sidecar text file by hand (post title, SEO title, meta description, slug, focus keyphrase):
+
+```bash
+pandoc body-without-title.md -t html5 --wrap=none -o article-wordpress.html
+```
+
+Plain text: put the labelled SEO title and meta description at the top, a separator line, then:
+
+```bash
+pandoc article.md -t plain --wrap=none -o article-body.txt
+```
 
 ## 3. Format by format
 
-| Format | What the file contains | Where the SEO title and meta description go | Fallback without the script |
+| Format | What the file contains | Where the SEO title and meta description go | Fallback without pandoc |
 |---|---|---|---|
 | **Word (.docx)** | Title, body, references; RTL paragraphs for RTL languages | Document properties (title, subject, description, keywords), plus a short visible "SEO" section at the end with labels in the article's language | The `docx` skill if available, or python-docx (set `w:bidi` and `w:rtl` for RTL) |
 | **PDF** | The Word version converted, so layout and RTL match | Same as Word (properties carry into the PDF) | The `pdf` skill, or HTML printed to PDF with a font that covers the script |

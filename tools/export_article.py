@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Optional helper, not part of the plugin. Usage is in the docstring below.
 """Export a finished Markdown article to delivery formats, with SEO title and
 meta description in the article's language and right-to-left support.
 

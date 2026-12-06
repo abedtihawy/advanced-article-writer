@@ -11,7 +11,7 @@ A free, open-source [Claude skill](https://support.claude.com/en/articles/125121
 - **Any language, right-to-left included.** Writes natively (not translated from English), with correct punctuation for Arabic, Hebrew, Persian, Urdu and others. Translations keep the original and adapt culturally.
 - **Follow-ups and responses** that pick up an earlier article without repeating it, and can match your previous writing voice.
 - **SEO and platforms.** SEO title and meta description in the article's language, hashtags, calls to action, and per-platform adaptation (website, LinkedIn, Medium, newsletter and more).
-- **Ready-to-publish files.** Word, PDF, plain text, Google Docs, ODF, HTML and WordPress-ready HTML, with RTL set correctly (`scripts/export_article.py`).
+- **Ready-to-publish files.** Word, PDF, plain text, Google Docs, ODF, HTML and WordPress-ready HTML, with RTL set correctly (uses pandoc; an optional one-step script is in [`tools/`](tools/)).
 - **Quality report** after each article, and revisions that change only what you asked for.
 
 ## Install
@@ -71,8 +71,8 @@ plugins/advanced-article-writer/          the plugin (what the Claude directory 
   skills/advanced-article-writer/         the skill (copy this folder to install it on its own)
     SKILL.md                              core principles, modes, workflow
     references/                           detailed rules, loaded only when needed
-    scripts/export_article.py             export to Word, PDF, HTML, WordPress and more
   evals/                                  10 test scenarios with graders
+tools/export_article.py                   optional one-step export to Word, PDF, HTML, WordPress and more
 dist/advanced-article-writer.zip          packaged skill for upload to claude.ai
 examples/                                 sample articles made with the skill
 docs/eval-results.md                      test results

@@ -21,7 +21,6 @@ references/multilingual-and-translation.md any language, RTL, translation
 references/follow-up-and-continuity.md     follow-ups, responses, voice matching
 references/platforms-and-seo.md            platform table, SEO, hashtags, CTA
 references/delivery-formats.md             Word, PDF, text, Google Doc, ODF, HTML, WordPress files
-scripts/export_article.py                  exports an article to those formats (needs pandoc; PDF needs LibreOffice)
 (test scenarios live in the plugin's evals/ folder, next to skills/)
 ```
 

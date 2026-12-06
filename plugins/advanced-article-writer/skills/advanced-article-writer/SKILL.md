@@ -21,7 +21,7 @@ Detailed procedures live in `references/`. Load only what the current task needs
 | `references/editorial-style-and-qa.md` | Before writing (style by article type) and before presenting (QA checklist, quality report and score). |
 | `references/multilingual-and-translation.md` | The article is not in English, uses a right-to-left script, or translation is requested. |
 | `references/follow-up-and-continuity.md` | The article continues or responds to an earlier article, or must match the user's previous writing. |
-| `references/delivery-formats.md` | The user wants a file: Word, PDF, plain text, Google Doc, ODF, HTML or WordPress-ready. Use `scripts/export_article.py` to produce them. |
+| `references/delivery-formats.md` | The user wants a file: Word, PDF, plain text, Google Doc, ODF, HTML or WordPress-ready. It shows how to produce them with pandoc. |
 | `references/platforms-and-seo.md` | A publication platform is named, SEO is on or "let Claude decide", or titles, meta descriptions, hashtags or a call to action are wanted. |
 
 If a reference file cannot be found, continue with the principles and workflow in this file; they are sufficient on their own for a sound article.

@@ -30,7 +30,7 @@ Ask for an article, blog post, op-ed, news piece, follow-up, rewrite, SEO versio
 
 - The skill is instructions for Claude. It has no hooks, MCP servers or background processes, and it sends no data anywhere by itself.
 - When an article needs research, Claude uses its own web search and fetch tools, as in any conversation.
-- File export uses the bundled script `skills/advanced-article-writer/scripts/export_article.py`, which runs only when you ask for a file. It calls `pandoc` (and LibreOffice for PDF) on your machine, reads the article you give it, and writes files to a local folder. It makes no network requests.
+- File export happens only when you ask for a file. Claude then runs `pandoc` (and LibreOffice for PDF) where Claude is working, on the article it wrote, and saves the files to a local folder. The plugin ships no scripts or programs of its own, and export makes no network requests.
 
 ## License
 
