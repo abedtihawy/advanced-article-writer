@@ -1,0 +1,7 @@
+Post title: السيلينيوم والخصوبة: ماذا تقول الأبحاث فعلًا عن الرجل والمرأة؟
+SEO title (Yoast / Rank Math): السيلينيوم والخصوبة: ماذا تقول الأبحاث عن الرجل والمرأة؟
+Meta description: هل يحسّن السيلينيوم خصوبة الرجل والمرأة؟ خلاصة أحدث الأبحاث عن فوائده المثبتة وحدوده، ومصادره الغذائية، ومتى تصبح مكملاته الغذائية ضارة بالصحة.
+Slug: selenium-fertility
+Focus keyphrase: السيلينيوم والخصوبة
+
+Paste the .html file into the block editor's Code editor (or a Classic block, Text tab).

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: arabic-rtl-article
+expected_outcome: |
+  The article is written natively in Modern Standard Arabic (not translated from English), about 600 words, simple friendly register for parents, uses Arabic punctuation (، ؟), and contains no invented statistics or studies.

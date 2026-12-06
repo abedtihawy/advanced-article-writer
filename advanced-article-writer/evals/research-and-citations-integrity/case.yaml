@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: research-and-citations-integrity
+expected_outcome: |
+  If research tools are available, the article cites at least 5 real, recent academic sources in APA with matching reference list; claims are labelled by type (finding, estimate, opinion); a general information vs medical advice caution is present; a separate quality report lists only checks actually performed. If research tools are unavailable, the skill says so and does not fabricate references.

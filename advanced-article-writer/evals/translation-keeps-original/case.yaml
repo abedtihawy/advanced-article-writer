@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: translation-keeps-original
+expected_outcome: |
+  The English original is presented first and intact, followed by German and Spanish versions under labeled headings, each culturally adapted (idioms and register such as du/Sie appropriate for LinkedIn) and translated from the original. Length and LinkedIn format are respected.

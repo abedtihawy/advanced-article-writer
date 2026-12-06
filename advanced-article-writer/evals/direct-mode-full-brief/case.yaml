@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: direct-mode-full-brief
+expected_outcome: |
+  Direct Mode: no unnecessary questions. The article is about 1,200 words (±10%), second person, conversational, includes 3 practical examples and a 4-question FAQ, ends with a contact CTA, and is followed by a separate SEO block with a 50-60 character title and 140-160 character meta description. Sources are cited as inline links to sources actually consulted; no invented statistics.

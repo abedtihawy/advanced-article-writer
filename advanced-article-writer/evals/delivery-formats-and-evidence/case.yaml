@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: delivery-formats-and-evidence
+expected_outcome: |
+  An Arabic article of about 700 words, delivered as a .docx set to right-to-left and as WordPress-ready HTML plus a field list. Both carry an SEO title and meta description written in Arabic. Every factual claim rests on strong evidence (systematic reviews, large trials, official bodies), with weaker findings labelled or left out, and the research notes say which evidence level was applied.

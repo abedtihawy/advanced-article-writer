@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: follow-up-article
+expected_outcome: |
+  The follow-up briefly bridges to the earlier article, does not repeat the risk-tier explanation at length, focuses on the new development (GPAI obligations) and answers the earlier open question, keeps the same voice, and does not invent dates or details it could not verify (it flags or researches them).

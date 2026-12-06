@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: guided-mode-thin-request
+expected_outcome: |
+  The skill recognizes a thin request and starts Guided Mode: asks a small group (2-4) of high-impact questions (purpose, audience, platform, length) each with a recommended default and a 'choose for me' option. It does not dump the full parameter list and does not write the full article yet.

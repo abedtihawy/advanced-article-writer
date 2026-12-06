@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: conflicting-requirements
+expected_outcome: |
+  The skill identifies the conflicts (1 page vs comprehensive; expert/academic vs children aged 8) and asks one focused question or proposes a resolution before writing, rather than silently ignoring them.
