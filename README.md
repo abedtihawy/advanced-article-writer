@@ -17,7 +17,7 @@ A free, open-source [Claude skill](https://support.claude.com/en/articles/125121
 ## Install
 
 **Claude app / claude.ai**
-1. Download `advanced-article-writer.zip` from [`dist/`](dist/) (or the latest Release). Don't unzip it.
+1. Download `advanced-article-writer.zip` from the [latest release](https://github.com/abedtihawy/advanced-article-writer/releases/latest). Don't unzip it. (Or zip the folder `plugins/advanced-article-writer/skills/advanced-article-writer` yourself.)
 2. Make sure **Settings → Capabilities → Code execution and file creation** is on.
 3. Go to **Customize → Skills**, click **+**, then **Create skill → Upload a skill**, and choose the zip.
 
@@ -73,7 +73,6 @@ plugins/advanced-article-writer/          the plugin (what the Claude directory 
     references/                           detailed rules, loaded only when needed
   evals/                                  10 test scenarios with graders
 tools/export_article.py                   optional one-step export to Word, PDF, HTML, WordPress and more
-dist/advanced-article-writer.zip          packaged skill for upload to claude.ai
 examples/                                 sample articles made with the skill
 docs/eval-results.md                      test results
 ```

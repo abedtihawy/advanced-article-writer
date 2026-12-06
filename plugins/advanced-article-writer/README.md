@@ -20,7 +20,7 @@ In Claude Code:
 /plugin install advanced-article-writer --marketplace abedtihawy/advanced-article-writer
 ```
 
-On claude.ai and the Claude app, add it from the directory, or upload the skill zip from the repository's `dist/` folder under Customize → Skills.
+On claude.ai and the Claude app, add it from the directory, or upload the skill zip from the repository's latest release under Customize → Skills.
 
 ## How to use it
 

@@ -19,7 +19,7 @@
 ## التثبيت
 
 **تطبيق Claude أو claude.ai**
-1. نزّل الملف `advanced-article-writer.zip` من مجلد [`dist/`](dist/) أو من آخر إصدار (Release)، ولا تفك ضغطه.
+1. نزّل الملف `advanced-article-writer.zip` من [آخر إصدار](https://github.com/abedtihawy/advanced-article-writer/releases/latest)، ولا تفك ضغطه. (أو اضغط المجلد `plugins/advanced-article-writer/skills/advanced-article-writer` بنفسك.)
 2. تأكد من تفعيل **Code execution and file creation** في Settings ← Capabilities.
 3. اذهب إلى **Customize ← Skills**، واضغط **+** ثم **Create skill ← Upload a skill**، واختر الملف.
 
